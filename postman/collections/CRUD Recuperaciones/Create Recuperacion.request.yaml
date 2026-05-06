@@ -1,0 +1,17 @@
+$kind: http-request
+method: POST
+url: '{{baseUrl}}/recuperaciones'
+order: 4000
+name: 'Create Recuperacion'
+headers:
+  - key: 'Content-Type'
+    value: 'application/json'
+body:
+  type: json
+  content: |-
+    {
+      "id_interno": "MED-001",
+      "gestiona": "Andrea",
+      "accion_bia_confirmada": "Confirmada",
+      "usuario": "Cliente Test"
+    }

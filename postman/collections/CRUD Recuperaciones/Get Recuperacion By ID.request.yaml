@@ -1,0 +1,5 @@
+$kind: http-request
+method: GET
+url: '{{baseUrl}}/recuperaciones/{{recuperacionId}}'
+order: 3000
+name: 'Get Recuperacion By ID'

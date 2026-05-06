@@ -1,0 +1,5 @@
+$kind: http-request
+method: DELETE
+url: '{{baseUrl}}/recuperaciones/{{recuperacionId}}'
+order: 6000
+name: 'Delete Recuperacion'

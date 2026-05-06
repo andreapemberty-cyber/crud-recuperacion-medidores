@@ -1,0 +1,7 @@
+$kind: collection
+name: 'CRUD Recuperaciones'
+variables:
+  - key: 'baseUrl'
+    value: 'http://localhost:3000'
+  - key: 'recuperacionId'
+    value: '1'

@@ -1,0 +1,17 @@
+$kind: http-request
+method: PUT
+url: '{{baseUrl}}/recuperaciones/{{recuperacionId}}'
+order: 5000
+name: 'Update Recuperacion'
+headers:
+  - key: 'Content-Type'
+    value: 'application/json'
+body:
+  type: json
+  content: |-
+    {
+      "id_interno": "MED-001",
+      "gestiona": "Andrea",
+      "accion_bia_confirmada": "Completada",
+      "usuario": "Cliente Test"
+    }
